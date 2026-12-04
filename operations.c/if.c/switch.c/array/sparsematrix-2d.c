@@ -12,7 +12,7 @@ int main(){
         }
     }
     total=r*c;
-    printf("Zero Elements = %d\n",zero);
+    print3f("Zero Elements = %d\n",zero);
     printf("Zero Elements = %d\n",total);
     if(zero>total/2){
         printf("Sparse Matrix");

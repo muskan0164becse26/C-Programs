@@ -7,7 +7,7 @@ int main(){
     for(i=0;i<n;i++){
         scanf("%d",&first[i]);
     }
-    printf("\n===========\n");
+    printf("\n===========\n"); 
     for(i=0;i<n;i++){
         printf("%d ",first[i]);
     }
