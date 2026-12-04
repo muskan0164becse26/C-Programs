@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main() {
+    int units;
+    double bill, surcharge = 0, totalamount;
+
+    printf("enter units : ");
+    scanf("%d", &units);
+
+    // conditional operator
+    bill = (units <= 100) ? units * 2 :
+           (units <= 300) ? (100 * 2 + (units - 100) * 3) :
+           (units <= 600) ? (100 * 2 + 200 * 3 + (units - 300) * 5) :
+           (100 * 2 + 200 * 3 + 300 * 5 + (units - 600) * 7);
+
+    //(units > 600) condition is already applied by default
+
+    surcharge = (bill > 2000) ? bill * 0.10 : 0;
+
+    totalamount = bill + surcharge + 100;
+
+    printf("%.2lf\n", totalamount);
+
+    return 0;
+}
